@@ -1,0 +1,18 @@
+axon:
+  axonserver:
+    enabled: false
+
+  eventhandling:
+    processors:
+      default:
+        mode: tracking
+  kafka:
+    bootstrap-servers: localhost:9092
+
+    producer:
+      retries: 0
+      acks: all
+
+    consumer:
+      group-id: bank-account-service
+      auto-offset-reset: earliest
